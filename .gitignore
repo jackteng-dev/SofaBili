@@ -1,0 +1,10 @@
+.tools/
+.gradle/
+.kotlin/
+build/
+local.properties
+*.apk
+*.pem
+*.jks
+*.keystore
+.idea/
